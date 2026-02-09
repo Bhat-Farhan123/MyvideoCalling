@@ -1,0 +1,27 @@
+.homepage-container{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+
+}
+
+.input-container input{
+  font-size: 26px;
+  display: block;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 12px;
+  border: 1px solid rgb(68, 67, 67);
+}
+
+.input-container button{
+  font-size: 26px;
+  display: block;
+  padding: 10px 110px;
+  margin: 10px;
+  cursor: pointer;
+    border-radius: 12px; 
+}
