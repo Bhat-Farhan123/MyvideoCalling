@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
 import Room from "./pages/Room";
 import { SocketProvider } from "./providers/Socket";
-import { PeerProvider } from "./providers/peer";
+import { PeerProvider } from "./providers/Peer";
 
 function App() {
   return (
