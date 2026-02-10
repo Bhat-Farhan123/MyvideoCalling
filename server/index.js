@@ -18,6 +18,10 @@ const emailToSocketMapping = new Map();
 const socketToEmailMapping = new Map();
 const roomToUsersMapping = new Map(); // Track users in each room
 
+app.get("/", (req, res) => {
+  res.send("Backend is running successfully 🚀");
+});
+
 io.on("connection", (socket) => {
   console.log("✅ New connection:", socket.id);
 
